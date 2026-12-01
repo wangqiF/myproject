@@ -1,0 +1,10 @@
+[workspace]
+authors = ["wangqiF <847751308@qq.com>"]
+channels = ['conda-forge']
+name = "myproject"
+platforms = ['win-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
