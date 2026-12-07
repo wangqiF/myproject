@@ -20,5 +20,18 @@ nn_from_scratch = { path = ".", editable = true }
 
 [tool.pixi.dependencies]
 numpy = ">=2.5.5,<3"
-matplotlib = ">=3.11.2,<4"
-pytest = ">=9.2.0,<10"
+
+[tool.pixi.feature.dev.dependencies]
+pytest = "*"
+matplotlib = "*"
+ruff = "*"
+python-build = "*"
+
+[tool.pixi.feature.dev.tasks]
+test = "pytest -v"
+lint = "ruff check src tests"
+fmt = "ruff format src tests"
+build = "python -m build"
+
+[tool.pixi.environments]
+dev = ["dev"]
