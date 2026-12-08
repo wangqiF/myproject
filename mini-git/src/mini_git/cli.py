@@ -1,8 +1,10 @@
 import argparse
-
+import os
+from . import data
 def init(args):
     print("Hello World!")
-
+    data.init()
+    print (f'Initialized empty ugit repository in {os.getcwd()}/{data.GIT_DIR}')
 def parse_args():
     parser = argparse.ArgumentParser()
 
