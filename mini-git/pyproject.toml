@@ -5,6 +5,9 @@ name = "mini-git"
 requires-python = ">= 3.11"
 version = "0.1.0"
 
+[project.scripts]
+mini-git = "mini_git.cli:main"
+
 [build-system]
 build-backend = "hatchling.build"
 requires = ["hatchling"]
